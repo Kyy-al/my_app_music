@@ -427,7 +427,7 @@ class _HomePageState extends State<HomePage> {
                   ),
           ),
         ],
-      ),
+      ), 
       floatingActionButton:
           FloatingActionButton.extended(
         onPressed: _pickAndAddSong,
